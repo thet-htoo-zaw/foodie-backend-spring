@@ -1,0 +1,15 @@
+
+
+type Query{
+    allDishes: [DishDto]
+    allDishesByRestaurantId(id:ID!):[DishDto]
+}
+
+
+type DishDto{
+    id: ID!
+    title: String
+    slogan: String
+    price: Float
+    image: String
+}
